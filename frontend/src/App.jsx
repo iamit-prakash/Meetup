@@ -12,9 +12,9 @@ const Meetups = () => {
     "https://meetup-neon.vercel.app/meetups"
   )
 
-  if (loading) return <p>Loading...</p>
-  if (error) return <p>Error...</p>
-
+  if (loading) return <h3 className="text-center mt-5 text-light">Loading...</h3>
+  if (error) return <h2 className="text-center mt-5 text-danger">Error...</h2>
+  
   const finalFiltered = data?.filter((event) => {
     const text = searchTerm.trim().toLowerCase()
 
@@ -33,6 +33,7 @@ const Meetups = () => {
 
     return matchesSearch && matchesType
   })
+  
   return (
     <>
       <Header
