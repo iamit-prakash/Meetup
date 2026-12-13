@@ -59,29 +59,6 @@ app.get("/meetups", async (req, res)=> {
     }
 })
 
-async function readByTitle(meetupTitle){
-    try {
-   const readByTitle = await Meetup.findOne({title: meetupTitle})     
-     return readByTitle;
-    } catch (error){
-        throw error
-    }
-}
- 
-
- app.get("/meetups/:meetupTitle", async (req, res)=> {
-   try {
-   const meetups = await readByTitle(req.params.meetupTitle)
-   if(meetups){
-    res.json(meetups)
-   } else {
-    res.status(404).json({error: "meetup not found."})
-   }
-   }  catch (error){
-    res.status(500).json({error: "failed to fetch by title."})
-   }
- })
-
  async function readById(meetupId){
    try {
       const meetup = await Meetup.findById(meetupId)
