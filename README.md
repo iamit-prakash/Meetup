@@ -5,6 +5,9 @@ A responsive Meetup Event web application where users can explore different even
 🚀 Live Demo
 https://meetup-65y4.vercel.app/
 
+Backend API URL -
+https://meetup-neon.vercel.app/meetups
+
 ## 📌 Features
 - 🔍 Search events by title and tags
 - 🎯 Filter events (Online / Offline)
